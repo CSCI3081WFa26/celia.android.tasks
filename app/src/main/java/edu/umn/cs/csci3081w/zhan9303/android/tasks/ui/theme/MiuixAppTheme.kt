@@ -12,7 +12,7 @@ fun MiuixAppTheme(
 ) {
     val controller = remember {
         ThemeController(
-            ColorSchemeMode.MonetSystem
+            ColorSchemeMode.System
         )
     }
 
